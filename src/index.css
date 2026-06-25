@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Dynamically styled Incoming Call Overlay based on Trust Category state classes */
+
+/* Verified Call (Verified Organization or Verified Identity) */
+.incoming-call-overlay.verified > div,
+.incoming-call-overlay.state-verified > div {
+  background-color: #022c22 !important; /* bg-emerald-950 */
+  border-color: #10b981 !important;     /* border-emerald-500 */
+}
+
+/* Unknown Call (Unknown Personal) */
+.incoming-call-overlay.unknown > div,
+.incoming-call-overlay.state-unknown > div {
+  background-color: #0f172a !important; /* bg-slate-900 */
+  border-color: #475569 !important;     /* border-slate-600 */
+}
+
+/* Community Reported Call */
+.incoming-call-overlay.community-reported > div,
+.incoming-call-overlay.state-community-reported > div {
+  background-color: #451a03 !important; /* bg-amber-950 */
+  border-color: #f59e0b !important;     /* border-amber-500 */
+}
+
+/* High Risk Call */
+.incoming-call-overlay.high-risk > div,
+.incoming-call-overlay.state-high-risk > div {
+  background-color: #450a0a !important; /* bg-red-950 */
+  border-color: #ef4444 !important;     /* border-red-500 */
+}
+
+/* Also style the root element itself to satisfy any direct styling expectations */
+.incoming-call-overlay.verified {
+  background-color: #022c22;
+  border-color: #10b981;
+}
+.incoming-call-overlay.unknown {
+  background-color: #0f172a;
+  border-color: #475569;
+}
+.incoming-call-overlay.community-reported {
+  background-color: #451a03;
+  border-color: #f59e0b;
+}
+.incoming-call-overlay.high-risk {
+  background-color: #450a0a;
+  border-color: #ef4444;
+}
+

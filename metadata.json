@@ -1,0 +1,6 @@
+{
+  "name": "TrustVerify",
+  "description": "A verified communication registry protecting citizens from scam communications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
