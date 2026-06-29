@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# TrustVerify
 
-# Run and deploy your AI Studio app
+TrustVerify is a platform that helps citizens identify and report fraudulent companies and allows verified organizations to build trust.
 
-This contains everything you need to run your app locally.
+## Features Implemented
 
-View your app in AI Studio: https://ai.studio/apps/5a3f09df-ba37-4717-b068-3185a95188ff
+* User Registration and Login
+* JWT Authentication
+* Protected APIs
+* Fraud Reporting System
+* Admin Dashboard (View Reports)
+* MongoDB Integration
+
+## Tech Stack
+
+* React
+* Node.js
+* Express.js
+* MongoDB Atlas
+* JWT Authentication
+
+## Project Status
+
+Backend Progress: ~75% Complete
+
+Upcoming Features:
+
+* Company Verification System
+* Trust Score System
+* Admin Approval/Rejection
+* Frontend Integration
+* Deployment
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   npm install
+
+2. Configure environment variables:
+   Create a .env file and add the required keys.
+
+3. Start the project:
+   npm run dev
